@@ -1,0 +1,73 @@
+
+:root {
+    --bg-main: #1a1b26;
+    --bg-card: #24283b;
+    --text-main: #c0caf5;
+    --text-accent: #7aa2f7;
+    --border-color: #414868;
+}
+
+body {
+    background-color: var(--bg-main) !important;
+    color: var(--text-main) !important;
+    font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+}
+
+.text-accent {
+    color: var(--text-accent) !important;
+}
+
+.border-secondary {
+    border-color: var(--border-color) !important;
+}
+
+.custom-card {
+    background-color: var(--bg-card) !important;
+    border: 1px solid var(--border-color);
+    border-radius: 16px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.custom-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.3);
+}
+
+.stats-img {
+    height: 165px;
+    max-width: 100%;
+    object-fit: contain;
+    border-radius: 8px;
+}
+
+.contact-link:hover {
+    transform: scale(1.05);
+    display: inline-block;
+    transition: transform 0.2s ease;
+}
+
+/* Animaciones simples */
+.slide-in {
+    animation: slideInDown 0.8s ease-out forwards;
+}
+
+.fade-in {
+    opacity: 0;
+    animation: fadeIn 1s ease-out forwards;
+    animation-delay: 0.3s;
+}
+
+@keyframes slideInDown {
+    from { opacity: 0; transform: translateY(-30px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+@media (max-width: 768px) {
+    .stats-img { height: auto; width: 100%; }
+}

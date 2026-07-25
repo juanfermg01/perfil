@@ -1,0 +1,21 @@
+{
+    "name": "Juan Fernando - Portafolio PWA",
+    "short_name": "JF Portafolio",
+    "start_url": "./index.html",
+    "display": "standalone",
+    "background_color": "#1a1b26",
+    "theme_color": "#24283b",
+    "description": "Portafolio profesional de Juan Fernando Mar\u00edn G\u00f3mez",
+    "icons": [
+        {
+            "src": "icon-192.png",
+            "sizes": "192x192",
+            "type": "image/png"
+        },
+        {
+            "src": "icon-512.png",
+            "sizes": "512x512",
+            "type": "image/png"
+        }
+    ]
+}
